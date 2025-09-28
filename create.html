@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Management System</title>
+    <link rel="stylesheet" href="./main.css" />
+  </head>
+
+  <body>
+
+    <div class="loader-container">
+  <div class="loader">
+    <div class="loader-square"></div>
+    <div class="loader-square"></div>
+    <div class="loader-square"></div>
+    <div class="loader-square"></div>
+    <div class="loader-square"></div>
+    <div class="loader-square"></div>
+    <div class="loader-square"></div>
+    <div class="loader-square"></div>
+  </div>
+</div>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="row">
+          <div class="logo">
+            <a href="#">UMS</a>
+          </div>
+          <!-- .logo -->
+
+          <nav class="d-flex gap-15">
+            <a href="./index.html">Home</a>
+            <a href="./create.html">Create</a>
+          </nav>
+          <!-- .d-flex.gap-15 -->
+        </div>
+        <!-- .row -->
+      </div>
+      <!-- .container -->
+    </header>
+    <!-- .header -->
+
+    <!-- Create User Section -->
+    <section class="create-user">
+      <div class="container">
+        <h1>Create New User</h1>
+        <form class="create-form">
+          <label for="userName">Username</label>
+          <input type="text" name="name" id="name" required />
+
+          <label for="email">Email</label>
+          <input type="email" name="email" id="email" required />
+
+          <label for="age">Age</label>
+          <input type="tel" name="age" id="age" required />
+
+          <button type="submit">Add User</button>
+        </form>
+        <!-- .create-form -->
+      </div>
+      <!-- .container -->
+    </section>
+    <!-- .create-user -->
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="./create.js"></script>
+  </body>
+</html>
